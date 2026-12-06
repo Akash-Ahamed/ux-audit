@@ -225,7 +225,7 @@ Add keyboard shortcuts with hints in menus; bulk and quick actions; favorites, r
 
 **Statement:** Dialogues should not contain irrelevant or rarely needed information. Every extra unit of information competes with the relevant units and reduces their visibility.
 
-**Why:** People don't read everything; the more on the screen, the more they miss. Clutter makes it harder to find and focus on desired actions. Color, shape, motion and Gestalt grouping guide the eye (file 03). "The more there is to see, the less of it users will see."
+**Why:** People don't read everything; the more on the screen, the more they miss. Clutter makes it harder to find and focus on desired actions. Color, shape, motion and Gestalt grouping guide the eye (file 03). Every extra element reduces how much of the rest gets noticed.
 
 ### How to apply
 1. **Reduce clutter** (contrast: a chaotic, everything-flashing page vs. Google's home page).
